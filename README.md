@@ -1,5 +1,9 @@
 # Determinants of interannual survival variation in two Atlantic salmon populations monitored over three decades
 
+R code and datasets used to model the interannual variation in egg-to-smolt survival and smolt-to-adult return rates of the St. Jean and Trinité Atlantic salmon populations (Québec, Canada).
+
+- **Article**: Alexandre Carbonneau, Matteo Giacomazzo, Jean-Pierre Tremblay, Ilias Hani, Julien April. (In prep.). Determinants of interannual survival variation in two Atlantic salmon populations monitored over three decades.
+- **Code author**: Alexandre Carbonneau, Université Laval
 
 ## Table of contents
 - [Repository structure](#repository-structure)
@@ -112,7 +116,8 @@ Caution: depending on the column, `year` is either the year of sea entry or the 
   | `Simulated Discharge (m3/s)` | Discharge simulated by CEQUEAU (m³/s) |
   | `Tw (degree C)` | Water temperature simulated by CEQUEAU (°C) |
 
-- **Publication**:
+- **Source**: Simulations provided by Ilias Hani, from Institut national de la recherche scientifique (INRS)
+- **Publication**: Published.
 
 #### Simulated discharge and water temperature — Trinité
 
@@ -127,7 +132,8 @@ Caution: depending on the column, `year` is either the year of sea entry or the 
   | `Simulated Discharge (m3/s)` | Discharge simulated by CEQUEAU (m³/s) |
   | `Simulated Tw (degree C)` | Water temperature simulated by CEQUEAU (°C) |
 
-- **Publication**:
+- **Source**: Simulations provided by Ilias Hani, from Institut national de la recherche scientifique (INRS)
+- **Publication**: Published.
 
 ### 1.3 Air temperature
 
@@ -948,8 +954,6 @@ Folder: `R/04_analysis/Sea/`
   | `ggpubr` | 0.6.3 |
   | `ggrepel` | 0.9.6 |
   | `ggridges` | 0.5.7 |
-  | `glmmTMB` | 1.1.14 |
-  | `glmnet` | 4.1.10 |
   | `here` | 1.0.2 |
   | `lmtest` | 0.9.40 |
   | `lubridate` | 1.9.5 |
@@ -981,5 +985,4 @@ Folder: `R/04_analysis/Sea/`
   | `units` | 1.0.0 |
   | `viridis` | 0.6.5 |
   | `whitebox` | 2.4.3 |
-  | `writexl` | 1.5.4 |
   | `zoo` | 1.8.15 |

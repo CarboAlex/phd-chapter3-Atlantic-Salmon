@@ -66,10 +66,6 @@ R/00_raw_data/salmon/Rapport St-Jean_Trinite_2024.xlsx
 # Scripts extracting the MELCCFP data for publication (not published)
 R/02_prepare_data/SURVIVAL_Salmon/
 
-# River temperature and discharge raw data
-R/00_raw_data/Temperature_Discharge_River/CEQEAU_Temperature_Discharge_1979_2024_SJ.csv
-R/00_raw_data/Temperature_Discharge_River/CEQEAU_Temperature_Discharge_1979_2024_TR.csv
-
 # Always publish example files regardless of the rules above
 !R/00_raw_data/**/*_EXAMPLE.csv
 !R/00_raw_data/**/*_EXAMPLE.xlsx
@@ -136,7 +132,7 @@ desktop.ini
 ~$*
 .~lock.*#
 
-# Temporary files created by R markdown
+# README working drafts (French and English versions, not published)
 README_FR.html
 README_AN.html
 README_FR.Rmd
